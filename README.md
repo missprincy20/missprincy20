@@ -1,8 +1,8 @@
-\<escape>\<!-- =====================================================   PRINCI | GITHUB PROFILE README   GitHub username: missprincy20 ===================================================== -->
+<escape>\<!-- =====================================================   PRINCI | GITHUB PROFILE README   GitHub username: missprincy20 ===================================================== -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="./assets/profile-banner.svg" width="100%" alt="Princy - Developer Banner"/>
+<img src="./assets/profile-banner.svg" width="100%" alt="Princy - Developer Banner"/>
 
 # Hi, I'm Princy 👋
 
@@ -10,10 +10,8 @@
 
 Building intelligent applications, practical software solutions, and scalable backend systems.
 
-\
 
-
-\</div>
+</div>
 
 ---
 
@@ -34,30 +32,18 @@ Building intelligent applications, practical software solutions, and scalable ba
 
 
 
-
-\
-
-
 **Backend & Frontend**
 
-
-
-\
 
 
 **AI / Machine Learning**
 
 
 
-\
-
 
 **Database & Tools**
 
 
-
-
-\
 
 
 ---
@@ -98,39 +84,37 @@ A tool for analyzing resumes, extracting skills and suggesting relevant job oppo
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=missprincy20&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=missprincy20\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>
+<img height="165" src="[https://github-readme-stats.vercel.app/api?username=missprincy20&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=missprincy20\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=missprincy20&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=missprincy20\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
+<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=missprincy20&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=missprincy20\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
 
-\<img width="95%" src="[https://streak-stats.demolab.com?user=missprincy20&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=missprincy20\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+<img width="95%" src="[https://streak-stats.demolab.com?user=missprincy20&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=missprincy20\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
 
-\</div>
+</div>
 
 ---
 
 ## 🐍 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<!-- Enable the contribution snake workflow before using this image -->
+<!-- Enable the contribution snake workflow before using this image -->
 
-\<img src="[https://raw.githubusercontent.com/missprincy20/missprincy20/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/missprincy20/missprincy20/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
+<img src="[https://raw.githubusercontent.com/missprincy20/missprincy20/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/missprincy20/missprincy20/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
 
-\</div>
+</div>
 
 ---
 
 ## 🤝 Let's Connect
 
-\<div align="center">
-
-\
+<div align="center">
 
 
 ### Thanks for visiting! ✨
 
-\<img src="./assets/footer.svg" width="100%" alt="Profile footer"/>
+<img src="./assets/footer.svg" width="100%" alt="Profile footer"/>
 
-\</div>\</escape>
+</div>\</escape>
