@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="1760" viewBox="0 0 1000 1760" role="img" aria-label="Princy GitHub profile HUD with profile photo, system information, about me, four projects and animated technology stack">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+.bg{fill:#050817}.grid{opacity:.48}.glow{filter:url(#glow)}
+.pulse{animation:pulse 2.8s ease-in-out infinite}.pulse2{animation:pulse 2.8s ease-in-out infinite .8s}
+.float{animation:float 5s ease-in-out infinite}.float2{animation:float 6s ease-in-out infinite 1s}
+.spin{transform-origin:810px 178px;animation:spin 24s linear infinite}.spin2{transform-origin:810px 178px;animation:spin 17s linear infinite reverse}
+.scan{animation:scan 9s linear infinite}.reveal{opacity:0;animation:reveal .9s ease-out forwards;animation-delay:var(--d,0s)}.bar{animation:bar 3s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.38}50%{opacity:1}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes scan{0%{transform:translateY(0);opacity:0}10%{opacity:.7}90%{opacity:.7}100%{transform:translateY(1600px);opacity:0}}
+@keyframes reveal{to{opacity:1;transform:translateY(0)}}@keyframes bar{0%,100%{opacity:.3}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+text{font-family:Inter,Segoe UI,Arial,sans-serif}.mono{font-family:Consolas,Monaco,monospace}.muted{fill:#91a4c8}.white{fill:#f2f6ff}.cyan{fill:#48e4ff}.violet{fill:#b69aff}.small{font-size:13px;letter-spacing:2px}.section{font-size:22px;font-weight:700;letter-spacing:2px}.body{font-size:17px}.card{fill:#0b1430;stroke:#263b69;stroke-width:1.2}.chip{fill:#111f40;stroke:#355080;stroke-width:1}
+</style>
+<defs>
+ <linearGradient id="bggrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07132c"/><stop offset=".52" stop-color="#080b20"/><stop offset="1" stop-color="#160d31"/></linearGradient>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#28e6ff"/><stop offset=".52" stop-color="#637cff"/><stop offset="1" stop-color="#bd69ff"/></linearGradient>
+ <radialGradient id="blue"><stop stop-color="#1a8dff" stop-opacity=".34"/><stop offset="1" stop-color="#1a8dff" stop-opacity="0"/></radialGradient>
+ <radialGradient id="purple"><stop stop-color="#a34cff" stop-opacity=".28"/><stop offset="1" stop-color="#a34cff" stop-opacity="0"/></radialGradient>
+ <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="gridpat" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#5c7ed2" stroke-opacity=".12" stroke-width="1"/></pattern>
+ <clipPath id="clip"><rect x="0" y="0" width="1000" height="1760" rx="26"/></clipPath>
+ <clipPath id="photoClip"><circle cx="245" cy="245" r="108"/></clipPath>
+ <clipPath id="streamClip"><rect x="70" y="1995" width="860" height="165" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="1760" fill="url(#bggrad)"/><rect width="1000" height="1760" fill="url(#gridpat)" class="grid"/>
+<circle cx="70" cy="120" r="390" fill="url(#blue)"/><circle cx="940" cy="700" r="390" fill="url(#purple)"/><circle cx="90" cy="1720" r="420" fill="url(#blue)"/>
+<rect x="22" y="22" width="956" height="1716" rx="22" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".7"/>
+<path d="M42 72H245L270 47H430M958 1630H790L765 1655H590" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".8"/>
+<g class="pulse" fill="#43e5ff"><circle cx="245" cy="72" r="4"/><circle cx="790" cy="1630" r="4"/><circle cx="958" cy="300" r="3"/></g>
+<text x="58" y="92" class="cyan mono small">P R I N C Y . S Y S // PROFILE INTERFACE</text><text x="940" y="92" text-anchor="end" class="muted mono small">[ ONLINE ]</text>
+<!-- TOP PROFILE + SYSTEM INFORMATION: two-column layout -->
+<!-- LEFT COLUMN: portrait and identity, preserving the same portrait/identity styling -->
+<g class="reveal" style="--d:.1s">
+ <circle cx="245" cy="245" r="124" fill="#0a1530" stroke="url(#neon)" stroke-width="3" filter="url(#glow)"/>
+ <circle cx="245" cy="245" r="114" fill="#101d3e" stroke="#48e4ff" stroke-opacity=".7" stroke-width="1.5"/>
+ <g clip-path="url(#photoClip)"><image x="137" y="137" width="216" height="216" preserveAspectRatio="xMidYMid slice" xlink:href="https://github.com/missprincy20.png"/><rect x="137" y="137" width="216" height="216" fill="#07132c" opacity=".06"/></g>
+ <circle cx="245" cy="245" r="108" fill="none" stroke="#b69aff" stroke-opacity=".7" stroke-width="1.2"/>
+ <path d="M245 105V121M245 369V385M105 245H121M369 245H385" stroke="#48e4ff" stroke-width="3" class="pulse"/>
+ <circle cx="340" cy="161" r="5" fill="#65f5bd" class="pulse"/>
+</g>
+<g class="reveal" style="--d:.25s">
+ <text x="245" y="420" text-anchor="middle" class="cyan mono small">IDENTITY / 001</text>
+ <text x="245" y="477" text-anchor="middle" class="white" font-size="52" font-weight="800" letter-spacing="3">PRINCY</text>
+ <rect x="70" y="497" width="350" height="3" rx="2" fill="url(#neon)" class="glow"/>
+ <text x="245" y="535" text-anchor="middle" class="violet" font-size="18" font-weight="700">AI/ML &amp; BACKEND DEVELOPER</text>
+ <text x="245" y="565" text-anchor="middle" class="muted" font-size="15">Computer Science Undergraduate</text>
+ <text x="245" y="598" text-anchor="middle" class="cyan mono" font-size="12">BUILDING IDEAS INTO REALITY <tspan class="pulse">_</tspan></text>
+</g>
+<!-- RIGHT COLUMN: system information, kept in vertical top-to-bottom order -->
+<g class="reveal" style="--d:.4s">
+ <text x="490" y="145" class="cyan mono small">01 / SYSTEM INFORMATION</text>
+ <rect x="474" y="165" width="484" height="470" rx="18" class="card"/>
+ <rect x="474" y="165" width="484" height="3" rx="2" fill="url(#neon)"/>
+ <g class="mono">
+  <text x="505" y="210" class="muted" font-size="12" letter-spacing="2">USER</text><text x="505" y="239" class="white" font-size="17">missprincy20</text><path d="M505 253H927" stroke="#355080" stroke-opacity=".65"/>
+  <text x="505" y="290" class="muted" font-size="12" letter-spacing="2">ROLE</text><text x="505" y="319" class="white" font-size="16">AI/ML + BACKEND DEVELOPER</text><path d="M505 333H927" stroke="#355080" stroke-opacity=".65"/>
+  <text x="505" y="370" class="muted" font-size="12" letter-spacing="2">BASE</text><text x="505" y="399" class="white" font-size="17">RAIGARH, INDIA</text><path d="M505 413H927" stroke="#355080" stroke-opacity=".65"/>
+  <text x="505" y="450" class="muted" font-size="12" letter-spacing="2">EDUCATION</text><text x="505" y="479" class="white" font-size="16">B.TECH / COMPUTER SCIENCE</text><path d="M505 493H927" stroke="#355080" stroke-opacity=".65"/>
+  <text x="505" y="530" class="muted" font-size="12" letter-spacing="2">CURRENT BUILD</text><text x="505" y="559" class="cyan" font-size="16">KALAKRITI MARKETPLACE</text>
+ </g>
+ <g class="pulse" fill="#48e4ff"><circle cx="928" cy="190" r="3"/><circle cx="928" cy="620" r="3"/></g>
+</g>
+<g transform="translate(0,-500)">
+<!-- 02 ABOUT ME: wide left-to-right panel -->
+<g class="reveal" style="--d:.55s">
+ <text x="58" y="1205" class="cyan mono small">02 / ABOUT ME</text>
+ <rect x="42" y="1225" width="916" height="190" rx="18" class="card"/><rect x="42" y="1225" width="916" height="3" rx="2" fill="url(#neon)"/>
+ <text x="72" y="1275" class="white body">I’m a Computer Science undergraduate interested in building useful software,</text>
+ <text x="72" y="1308" class="white body">intelligent applications and reliable backend systems.</text>
+ <text x="72" y="1353" class="muted body">I enjoy working with Python, APIs, databases and modern web technologies.</text>
+ <text x="72" y="1386" class="muted body">Currently developing KalaKriti and strengthening my software engineering skills.</text>
+</g>
+<!-- 03 exactly four projects -->
+<g class="reveal" style="--d:.7s">
+ <text x="58" y="1480" class="cyan mono small">03 / PROJECT ARCHIVE</text><text x="940" y="1480" text-anchor="end" class="muted mono small">04 PROJECT FILES</text>
+ <rect x="42" y="1500" width="446" height="190" rx="16" class="card"/><text x="68" y="1538" class="cyan mono" font-size="12" letter-spacing="1.5">PROJECT_01 // E-COMMERCE</text><text x="68" y="1578" class="white" font-size="21" font-weight="700">KalaKriti Marketplace</text><text x="68" y="1610" class="muted" font-size="15">E-commerce marketplace with product catalog,</text><text x="68" y="1634" class="muted" font-size="15">cart, orders and admin workflows.</text><text x="68" y="1665" class="cyan mono" font-size="11">REACT • TYPESCRIPT • FASTAPI • POSTGRESQL</text>
+ <rect x="512" y="1500" width="446" height="190" rx="16" class="card"/><text x="538" y="1538" class="cyan mono" font-size="12" letter-spacing="1.5">PROJECT_02 // PRODUCTIVITY</text><text x="538" y="1578" class="white" font-size="21" font-weight="700">AURA Voice Assistant</text><text x="538" y="1610" class="muted" font-size="15">Voice productivity, email management,</text><text x="538" y="1634" class="muted" font-size="15">focus mode and interview preparation.</text><text x="538" y="1665" class="cyan mono" font-size="11">PYTHON • FASTAPI • GROQ • SUPABASE</text>
+ <rect x="42" y="1710" width="446" height="190" rx="16" class="card"/><text x="68" y="1748" class="cyan mono" font-size="12" letter-spacing="1.5">PROJECT_03 // AI SEARCH</text><text x="68" y="1788" class="white" font-size="21" font-weight="700">Perplexity Clone</text><text x="68" y="1820" class="muted" font-size="15">AI search experience with web retrieval</text><text x="68" y="1844" class="muted" font-size="15">and multiple information agents.</text><text x="68" y="1875" class="cyan mono" font-size="11">REACT • TYPESCRIPT • SEARXNG • GROQ</text>
+ <rect x="512" y="1710" width="446" height="190" rx="16" class="card"/><text x="538" y="1748" class="cyan mono" font-size="12" letter-spacing="1.5">PROJECT_04 // KNOWLEDGE RETRIEVAL</text><text x="538" y="1788" class="white" font-size="21" font-weight="700">Domain-Specific RAG Chatbot</text><text x="538" y="1820" class="muted" font-size="15">PDF-based question answering using</text><text x="538" y="1844" class="muted" font-size="15">retrieval and vector search.</text><text x="538" y="1875" class="cyan mono" font-size="11">LANGCHAIN • FAISS • HUGGING FACE</text>
+</g>
+<!-- 04 stack stream directly under projects; two animated rows -->
+<g class="reveal" style="--d:.85s">
+ <text x="58" y="1965" class="cyan mono small">04 / STACK STREAM</text><text x="940" y="1965" text-anchor="end" class="muted mono small">CONTINUOUS LEARNING</text>
+ <rect x="42" y="1985" width="916" height="190" rx="18" class="card"/><rect x="42" y="1985" width="916" height="3" rx="2" fill="url(#neon)"/>
+ <g clip-path="url(#streamClip)">
+  <g class="mono" font-size="17" fill="#f2f6ff">
+   <g><rect x="0" y="2010" width="142" height="42" rx="21" class="chip"/><text x="71" y="2037" text-anchor="middle">PYTHON</text><rect x="157" y="2010" width="166" height="42" rx="21" class="chip"/><text x="240" y="2037" text-anchor="middle">JAVASCRIPT</text><rect x="338" y="2010" width="166" height="42" rx="21" class="chip"/><text x="421" y="2037" text-anchor="middle">TYPESCRIPT</text><rect x="519" y="2010" width="132" height="42" rx="21" class="chip"/><text x="585" y="2037" text-anchor="middle">REACT</text><rect x="666" y="2010" width="150" height="42" rx="21" class="chip"/><text x="741" y="2037" text-anchor="middle">FASTAPI</text><rect x="831" y="2010" width="175" height="42" rx="21" class="chip"/><text x="918" y="2037" text-anchor="middle">POSTGRESQL</text><animateTransform attributeName="transform" type="translate" from="0 0" to="-840 0" dur="20s" repeatCount="indefinite"/></g>
+   <g transform="translate(1000 0)"><rect x="0" y="2070" width="145" height="42" rx="21" class="chip"/><text x="72" y="2097" text-anchor="middle">NODE.JS</text><rect x="160" y="2070" width="145" height="42" rx="21" class="chip"/><text x="232" y="2097" text-anchor="middle">DOCKER</text><rect x="320" y="2070" width="160" height="42" rx="21" class="chip"/><text x="400" y="2097" text-anchor="middle">SUPABASE</text><rect x="495" y="2070" width="120" height="42" rx="21" class="chip"/><text x="555" y="2097" text-anchor="middle">FAISS</text><rect x="630" y="2070" width="165" height="42" rx="21" class="chip"/><text x="712" y="2097" text-anchor="middle">LANGCHAIN</text><rect x="810" y="2070" width="175" height="42" rx="21" class="chip"/><text x="897" y="2097" text-anchor="middle">STREAMLIT</text><animateTransform attributeName="transform" type="translate" from="1000 0" to="160 0" dur="20s" repeatCount="indefinite"/></g>
+  </g>
+ </g>
+</g>
+<text x="500" y="2200" text-anchor="middle" class="cyan mono" font-size="17" letter-spacing="2">LEARN • BUILD • INNOVATE</text><text x="500" y="2230" text-anchor="middle" class="muted mono" font-size="12" letter-spacing="2">GITHUB.COM/MISSPRINCY20</text>
+</g>
+<g class="scan"><rect x="28" y="100" width="944" height="2" fill="#48e4ff" opacity=".7" filter="url(#glow)"/></g>
+</g></svg>
