@@ -1,82 +1,63 @@
-<escape>\<!-- =====================================================   PRINCI | GITHUB PROFILE README   GitHub username: missprincy20 ===================================================== -->
+&#x20;\<p align="center">   <img src="./assets/profile-banner.svg" width="100%" alt="Princy - AI/ML and Backend Developer"/> </p>
 
-<div align="center">
+<h1 align="center">Hey there! 👋 I'm Princy</h1>
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Princy - Developer Banner"/>
+<h3 align="center">   AI/ML & Backend Developer | Computer Science Undergraduate </h3>
 
-# Hi, I'm Princy 👋
-
-### AI/ML & Backend Developer
-
-Building intelligent applications, practical software solutions, and scalable backend systems.
-
-
-</div>
+<p align="center">
+&#x20; <a href="[https://readme-typing-svg.demolab.com](https://readme-typing-svg.demolab.com)">
+&#x20;   <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Exploring+AI%2FML+%26+Backend+Development;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code+%E2%98%95](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Reality;Exploring+AI%2FML+%26+Backend+Development;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code+%E2%98%95)" alt="Typing SVG"/>
+&#x20; </a>
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Science undergraduate.
-- 💻 Interested in Backend Development, AI/ML and Software Engineering.
-- 🧠 Exploring intelligent systems, APIs and full-stack applications.
-- 🔭 Currently building **KalaKriti**, an e-commerce marketplace.
-- 🌱 Continuously learning and improving my development skills.
-- 🎯 Focused on writing clean code and building useful projects.
+- 🎓 Computer Science undergraduate passionate about software development.
+- 💻 Interested in Backend Development, AI/ML and building practical applications.
+- 🚀 Currently developing **KalaKriti**, an e-commerce marketplace.
+- 🧠 Exploring APIs, databases, AI integrations and scalable applications.
+- 🌱 Always learning, experimenting and improving my skills.
+- ⚡ I enjoy turning ideas into useful projects.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Programming Languages**
-
-
-
-**Backend & Frontend**
-
-
-
-**AI / Machine Learning**
-
-
-
-
-**Database & Tools**
-
-
-
+<p align="center">   <img src="[https://skillicons.dev/icons?i=python,cpp,js,ts,react,nodejs,fastapi,html,css,tailwind,postgres,supabase,docker,git,github,vscode&theme=dark&perline=8](https://skillicons.dev/icons?i=python,cpp,js,ts,react,nodejs,fastapi,html,css,tailwind,postgres,supabase,docker,git,github,vscode\&theme=dark\&perline=8)" alt="Tech Stack"/> </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 01. KalaKriti — E-commerce Marketplace
+### 1. KalaKriti — E-commerce Marketplace
 
-A marketplace project focused on product discovery, shopping, authentication, orders and administration.
+A marketplace platform focused on product listings, shopping, orders and user experience.
 
 **Tech:** React, TypeScript, FastAPI, PostgreSQL, SQLAlchemy
 
-### 02. AURA — Voice Productivity Assistant
+### 2. AURA — Voice Productivity Assistant
 
-A voice-enabled productivity assistant with email management, focus mode and interview preparation features.
+A voice-enabled productivity assistant with email management, authentication and productivity features.
 
 **Tech:** Python, FastAPI, Groq, Supabase, Google OAuth, Gmail API
 
-### 03. Perplexity Clone
+### 3. Perplexity Clone
 
-An AI-powered search application exploring web search and multiple information retrieval agents.
+An AI-powered search application integrating web search and AI-generated responses.
 
 **Tech:** React, TypeScript, SearxNG, Groq, Gemini
 
-### 04. Domain-Specific RAG Chatbot
+### 4. Domain-Specific RAG Chatbot
 
-A document question-answering application that retrieves relevant information from uploaded PDFs.
+A document-based chatbot that answers questions using uploaded PDF content.
 
 **Tech:** Python, LangChain, FAISS, Hugging Face, Groq
 
-### 05. Resume Analyzer & Job Recommendation System
+### 5. Resume Analyzer & Job Recommendation System
 
-A tool for analyzing resumes, extracting skills and suggesting relevant job opportunities.
+An application that analyzes resumes, extracts skills and recommends relevant job opportunities.
 
 **Tech:** Python, Streamlit, Scikit-learn, TF-IDF, Sentence Transformers
 
@@ -84,37 +65,24 @@ A tool for analyzing resumes, extracting skills and suggesting relevant job oppo
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<p align="center">   <img height="165" src="[https://github-readme-stats.vercel.app/api?username=missprincy20&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=missprincy20\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>   <img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=missprincy20&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=missprincy20\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> </p>
 
-<img height="165" src="[https://github-readme-stats.vercel.app/api?username=missprincy20&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=missprincy20\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>
-
-<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=missprincy20&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=missprincy20\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
-
-<img width="95%" src="[https://streak-stats.demolab.com?user=missprincy20&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=missprincy20\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
-
-</div>
+<p align="center">   <img src="[https://streak-stats.demolab.com?user=missprincy20&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=missprincy20\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> </p>
 
 ---
 
-## 🐍 Contribution Activity
+## 🐍 Contribution Snake
 
-<div align="center">
-
-<!-- Enable the contribution snake workflow before using this image -->
-
-<img src="[https://raw.githubusercontent.com/missprincy20/missprincy20/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/missprincy20/missprincy20/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
-
-</div>
+<p align="center">   <img src="[https://raw.githubusercontent.com/missprincy20/missprincy20/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/missprincy20/missprincy20/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/> </p>
 
 ---
 
 ## 🤝 Let's Connect
 
-<div align="center">
+<p align="center">   <a href="[https://www.linkedin.com/in/princy-patle/](https://www.linkedin.com/in/princy-patle/)">     <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   </a>   <a href="[https://github.com/missprincy20](https://github.com/missprincy20)">     <img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   </a> </p>
 
+---
 
-### Thanks for visiting! ✨
+<p align="center">   <i>Thanks for visiting my profile! Let's build something amazing. ✨</i> </p>
 
-<img src="./assets/footer.svg" width="100%" alt="Profile footer"/>
-
-</div>\</escape>
+<p align="center">   <img src="./assets/footer.svg" width="100%" alt="Keep Building. Keep Learning."/> </p>
